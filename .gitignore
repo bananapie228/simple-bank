@@ -1,0 +1,9 @@
+# OS files
+.DS_Store
+*.DS_Store
+
+# Environment / Secrets
+*.env
+
+# Binaries
+bin/
